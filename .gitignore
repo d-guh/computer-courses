@@ -4,6 +4,7 @@
 # Linux
 *~
 ~*
+.~*
 .nfs*
 *.swp
 .fuse_hidden*
