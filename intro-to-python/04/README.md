@@ -19,6 +19,6 @@
 
 ## Decision trees
 
-## Demo: TBD
+## Demo: Text-based adventure game
 
-## **Activity:** grade calculator, ticket-pricing, text-based adventure
+## **Activity:** Final grade calculator
