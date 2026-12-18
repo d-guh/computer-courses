@@ -30,7 +30,7 @@ print("=== Incorrect chained comparison ===")
 # Chained comparison written incorrectly
 # Or just flipped comparators in general
 
-# Intended: Check if score is between 1 and 50
+# Intended: Check if score is between 1 and 10
 score = 5
 
 # Incorrect: Checks if score is LESS THAN 1 and LESS THAN 10

@@ -71,3 +71,6 @@ if english_choice == 'y':
     print(f"English: {english_average:.2f} ({english_letter})")
 if science_choice == 'y':
     print(f"Science: {science_average:.2f} ({science_letter})")
+
+if math_choice != 'y' and english_choice != 'y' and science_choice != 'y':
+    print("You are a bum")
